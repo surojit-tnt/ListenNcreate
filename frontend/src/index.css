@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  color: #f1ede3;
+  background: #131410;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --canvas: #131410;
+  --panel: #1b1c18;
+  --panel-raised: #22231e;
+  --panel-high: #2a2b25;
+  --panel-deep: #0e0f0b;
+  --brass: #e1c28d;
+  --brass-deep: #b69a68;
+  --text: #f1ede3;
+  --muted: #a7a397;
+  --line: #343531;
+  --error: #ffb4ab;
+  --success: #d8dfbb;
+  --body-font: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --editorial-font: 'Playfair Display', Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--canvas);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  font-family: var(--body-font);
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--canvas);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: var(--canvas);
+  background: var(--brass);
+}
